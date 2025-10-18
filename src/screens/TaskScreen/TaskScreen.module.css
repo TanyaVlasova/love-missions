@@ -1,0 +1,43 @@
+/* .container {
+  min-height: 100vh;
+  padding: 30vh 20px 20vh;
+  box-sizing: border-box;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+} */
+
+.page {
+  height: 400vh;
+  background-color: #121212;
+}
+
+.container {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.circle {
+  width: 300%;
+  aspect-ratio: 1;
+  position: absolute;
+  top: 50%;
+  left: -100%;
+}
+
+.card {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@media (max-width: 768px) {
+  .circle {
+    width: 400%;
+    left: -150%;
+  }
+}

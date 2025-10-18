@@ -1,0 +1,73 @@
+.container {
+  min-height: 100vh;
+  padding: 50px 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.title {
+  width: 100%;
+  font-size: 40px;
+  text-shadow: var(--text-shadow);
+  margin-bottom: 40px;
+  color: var(--pink);
+}
+
+.rules {
+  width: 100%;
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #ae9897;
+}
+
+.rule {
+  position: relative;
+  padding-left: 15px;
+
+  &::before {
+    content: "·";
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+}
+
+.field {
+  width: 100%;
+  color: #ae9897;
+}
+
+.question {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.variant {
+  margin-bottom: 30px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.radio {
+  height: 30px;
+  width: 30px;
+  border: 1px solid;
+  border-radius: 5px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 100ms ease-in-out, border-color 100ms ease-in-out;
+  background-color: transparent;
+}
+
+.selected {
+  border-color: #ae9897;
+  background-color: #ae9897;
+}
+
+.label {
+  font-size: 16px;
+}

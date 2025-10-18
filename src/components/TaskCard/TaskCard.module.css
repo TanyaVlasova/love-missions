@@ -1,0 +1,91 @@
+.card {
+  width: 25vw;
+  aspect-ratio: 0.74;
+  background-color: var(--pink);
+  border-radius: 0.6vw;
+  padding: 3vw 2vw;
+  box-sizing: border-box;
+  font-size: calc(25vw / 100);
+  color: var(--black);
+  box-shadow: 0 0 20px 0 #00000020;
+}
+
+.head {
+  margin-bottom: 2vw;
+  display: flex;
+  justify-content: space-between;
+}
+
+.number {
+  font-size: 16em;
+  line-height: 1;
+}
+
+.checkbox {
+  width: 2.5vw;
+  height: 2.5vw;
+  border: 1px solid;
+  border-radius: 0.6vw;
+  margin-top: 1vw;
+  position: relative;
+}
+
+.name {
+  font-size: 9em;
+  margin-bottom: 2vw;
+}
+
+.description {
+  font-size: 5em;
+}
+
+.completed {
+  background-color: var(--beige);
+
+  & .checkbox::after {
+    content: "✓";
+    font-size: 15em;
+    position: absolute;
+    top: -70%;
+    left: -0%;
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: 55vw;
+    padding: 5vw 3vw;
+    font-size: calc(50vw / 100);
+  }
+
+  .head {
+    margin-bottom: 4vw;
+  }
+
+  .number {
+    font-size: 16em;
+  }
+
+  .checkbox {
+    width: 4vw;
+    height: 4vw;
+    margin-top: 1vw;
+  }
+
+  .name {
+    font-size: 10em;
+    margin-bottom: 2vw;
+  }
+
+  .description {
+    font-size: 6em;
+  }
+
+  .completed {
+    & .checkbox::after {
+      font-size: 15em;
+      top: -80%;
+      left: -10%;
+    }
+  }
+}

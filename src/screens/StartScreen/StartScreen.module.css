@@ -1,0 +1,25 @@
+.container {
+  min-height: 100vh;
+  padding: 30vh 20px 20vh;
+  box-sizing: border-box;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.title {
+  font-size: 50px;
+  text-shadow: var(--text-shadow);
+  color: var(--pink);
+}
+
+.description {
+  font-size: 16px;
+}
+
+.emoji {
+  font-size: 100px;
+}
